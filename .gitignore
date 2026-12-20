@@ -1,0 +1,9 @@
+/external/
+/build/
+.vs/
+*.exe
+*.mp4
+*.user
+*.pdb
+*.obj
+*.log
